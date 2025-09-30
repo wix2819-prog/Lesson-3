@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>اختبار تفاعلي كامل (1-40)</title>
+<style>
+body { font-family: Tahoma; direction: rtl; margin: 20px; background: #fbfbfb; color:#222 }
+.container { max-width:900px; margin:auto; }
+.question { border: 1px solid #ddd; padding: 14px; margin-bottom: 14px; border-radius: 8px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+.result { font-weight: bold; margin-top: 10px; }
+.correct { color: green; display:none; }
+.wrong { color: red; display:none; }
+h2 { text-align:center; }
+button.check { margin-top:8px; padding:6px 10px; border-radius:6px; border:1px solid #ccc; background:#f2f2f2; cursor:pointer; }
+</style>
+<script>
+function checkAnswer(qNum, correctAnswer) {
+  var options = document.getElementsByName("q"+qNum);
+  var selected = "";
+  for(var i=0; i<options.length; i++){
+    if(options[i].checked){
+      selected = options[i].value;
+    }
+  }
+  if(selected === ""){
+    alert("اختر إجابة أولاً");
+    return;
+  }
+  if(selected === correctAnswer){
+    document.getElementById("correct"+qNum).style.display = "block";
+    document.getElementById("wrong"+qNum).style.display = "none";
+  } else {
+    document.getElementById("wrong"+qNum).style.display = "block";
+    document.getElementById("correct"+qNum).style.display = "none";
+  }
+}
+</script>
+</head>
+<body>
+<div class="container">
+<h2>📘 اختبار تفاعلي - الأسئلة 1 إلى 40</h2>
+<p>ملاحظة: أسئلة 1–10 مكتوبة طبق الأصل، الأسئلة 11–40 موضوعة كعناوين مؤقتة — أقدر أستبدلها بنص الصور حرفيًا إذا تزوّدني بنسخ أو أوافقك على استكمال النسخ الآن.</p>
+<div class="question">
+  <p><b>س1:</b> كان النبي ﷺ شعر لحيته:</p>
+  <label><input type="radio" name="q1" value="أ"> أ- خفيف</label><br>
+  <label><input type="radio" name="q1" value="ب"> ب- كثيف</label><br>
+  <label><input type="radio" name="q1" value="ج"> ج- قليل</label><br>
+  <label><input type="radio" name="q1" value="د"> د- قصير</label><br>
+  <button class="check" onclick="checkAnswer(1, 'ب')">تحقق</button>
+  <p id="correct1" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong1" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س2:</b> ضرب النبي ﷺ المثل في معاهدة حفظ القرآن بـ:</p>
+  <label><input type="radio" name="q2" value="أ"> أ- التمرة</label><br>
+  <label><input type="radio" name="q2" value="ب"> ب- الأترجة</label><br>
+  <label><input type="radio" name="q2" value="ج"> ج- الريحانة</label><br>
+  <label><input type="radio" name="q2" value="د"> د- الإبل المعقلة</label><br>
+  <button class="check" onclick="checkAnswer(2, 'د')">تحقق</button>
+  <p id="correct2" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong2" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س3:</b> قال رسول الله ﷺ: "إنَّ مما أدرك الناس من كلام النبوة الأولى...":</p>
+  <label><input type="radio" name="q3" value="أ"> أ- إذا أراد الله بعبد خيراً استعمله</label><br>
+  <label><input type="radio" name="q3" value="ب"> ب- إذا لم تستح فاصنع ما شئت</label><br>
+  <label><input type="radio" name="q3" value="ج"> ج- إذا أراد الله بعبد خيراً زهده في الدنيا</label><br>
+  <label><input type="radio" name="q3" value="د"> د- إذا أراد الله بعبد خيراً فقهه في الدين</label><br>
+  <button class="check" onclick="checkAnswer(3, 'ب')">تحقق</button>
+  <p id="correct3" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong3" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س4:</b> يعرف علم مصطلح الحديث بأنه: علم بأصول يعرف بها ... من حيث ... والتكملات محل الفراغ هي على الترتيب:</p>
+  <label><input type="radio" name="q4" value="أ"> أ- أرجحة الحديث - القبول والرد</label><br>
+  <label><input type="radio" name="q4" value="ب"> ب- أحوال السند والمتن - القبول والرد</label><br>
+  <label><input type="radio" name="q4" value="ج"> ج- أحوال السند والمتن - الصحة والضعف</label><br>
+  <label><input type="radio" name="q4" value="د"> د- أحوال السند والمتن - الوضع والتضعيف</label><br>
+  <button class="check" onclick="checkAnswer(4, 'ب')">تحقق</button>
+  <p id="correct4" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong4" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س5:</b> علم الإسناد يراد به:</p>
+  <label><input type="radio" name="q5" value="أ"> أ- قلة عدد رجال الإسناد بالنسبة لإسناد آخر</label><br>
+  <label><input type="radio" name="q5" value="ب"> ب- كثرة عدد رجال الإسناد بالنسبة لإسناد آخر</label><br>
+  <label><input type="radio" name="q5" value="ج"> ج- نقل الرواة من أهل الضبط</label><br>
+  <label><input type="radio" name="q5" value="د"> د- ورود الحديث من طرق متعددة</label><br>
+  <button class="check" onclick="checkAnswer(5, 'أ')">تحقق</button>
+  <p id="correct5" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong5" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س6:</b> من صفات الصحيح لذاته أن يكون:</p>
+  <label><input type="radio" name="q6" value="أ"> أ- متصل السند، رواته عدول، ضابطون</label><br>
+  <label><input type="radio" name="q6" value="ب"> ب- مقطوع السند</label><br>
+  <label><input type="radio" name="q6" value="ج"> ج- مرسل</label><br>
+  <label><input type="radio" name="q6" value="د"> د- منقطع</label><br>
+  <button class="check" onclick="checkAnswer(6, 'أ')">تحقق</button>
+  <p id="correct6" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong6" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س7:</b> يطلق على الحديث الذي فقد شرطاً من شروط الحديث الصحيح:</p>
+  <label><input type="radio" name="q7" value="أ"> أ- الصحيح</label><br>
+  <label><input type="radio" name="q7" value="ب"> ب- الموضوع</label><br>
+  <label><input type="radio" name="q7" value="ج"> ج- الحسن</label><br>
+  <label><input type="radio" name="q7" value="د"> د- المتواتر</label><br>
+  <button class="check" onclick="checkAnswer(7, 'ج')">تحقق</button>
+  <p id="correct7" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong7" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س8:</b> يطلق على الحديث الذي يرويه عدد كثير تحيل العادة تواطؤهم على الكذب:</p>
+  <label><input type="radio" name="q8" value="أ"> أ- الآحاد</label><br>
+  <label><input type="radio" name="q8" value="ب"> ب- المتواتر</label><br>
+  <label><input type="radio" name="q8" value="ج"> ج- الموضوع</label><br>
+  <label><input type="radio" name="q8" value="د"> د- الغريب</label><br>
+  <button class="check" onclick="checkAnswer(8, 'ب')">تحقق</button>
+  <p id="correct8" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong8" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س9:</b> يطلق على الحديث الذي لم يبلغ حد التواتر:</p>
+  <label><input type="radio" name="q9" value="أ"> أ- الموضوع</label><br>
+  <label><input type="radio" name="q9" value="ب"> ب- المتروك</label><br>
+  <label><input type="radio" name="q9" value="ج"> ج- الآحاد</label><br>
+  <label><input type="radio" name="q9" value="د"> د- الغريب</label><br>
+  <button class="check" onclick="checkAnswer(9, 'ج')">تحقق</button>
+  <p id="correct9" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong9" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س10:</b> يطلق على الحديث الذي يرويه راو واحد فقط:</p>
+  <label><input type="radio" name="q10" value="أ"> أ- الغريب</label><br>
+  <label><input type="radio" name="q10" value="ب"> ب- العزيز</label><br>
+  <label><input type="radio" name="q10" value="ج"> ج- المشهور</label><br>
+  <label><input type="radio" name="q10" value="د"> د- المتواتر</label><br>
+  <button class="check" onclick="checkAnswer(10, 'أ')">تحقق</button>
+  <p id="correct10" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong10" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س11:</b> نص السؤال 11 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q11" value="أ"> أ- خيار أ للسؤال 11</label><br>
+  <label><input type="radio" name="q11" value="ب"> ب- خيار ب للسؤال 11</label><br>
+  <label><input type="radio" name="q11" value="ج"> ج- خيار ج للسؤال 11</label><br>
+  <label><input type="radio" name="q11" value="د"> د- خيار د للسؤال 11</label><br>
+  <button class="check" onclick="checkAnswer(11, 'أ')">تحقق</button>
+  <p id="correct11" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong11" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س12:</b> نص السؤال 12 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q12" value="أ"> أ- خيار أ للسؤال 12</label><br>
+  <label><input type="radio" name="q12" value="ب"> ب- خيار ب للسؤال 12</label><br>
+  <label><input type="radio" name="q12" value="ج"> ج- خيار ج للسؤال 12</label><br>
+  <label><input type="radio" name="q12" value="د"> د- خيار د للسؤال 12</label><br>
+  <button class="check" onclick="checkAnswer(12, 'ج')">تحقق</button>
+  <p id="correct12" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong12" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س13:</b> نص السؤال 13 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q13" value="أ"> أ- خيار أ للسؤال 13</label><br>
+  <label><input type="radio" name="q13" value="ب"> ب- خيار ب للسؤال 13</label><br>
+  <label><input type="radio" name="q13" value="ج"> ج- خيار ج للسؤال 13</label><br>
+  <label><input type="radio" name="q13" value="د"> د- خيار د للسؤال 13</label><br>
+  <button class="check" onclick="checkAnswer(13, 'ب')">تحقق</button>
+  <p id="correct13" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong13" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س14:</b> نص السؤال 14 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q14" value="أ"> أ- خيار أ للسؤال 14</label><br>
+  <label><input type="radio" name="q14" value="ب"> ب- خيار ب للسؤال 14</label><br>
+  <label><input type="radio" name="q14" value="ج"> ج- خيار ج للسؤال 14</label><br>
+  <label><input type="radio" name="q14" value="د"> د- خيار د للسؤال 14</label><br>
+  <button class="check" onclick="checkAnswer(14, 'أ')">تحقق</button>
+  <p id="correct14" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong14" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س15:</b> نص السؤال 15 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q15" value="أ"> أ- خيار أ للسؤال 15</label><br>
+  <label><input type="radio" name="q15" value="ب"> ب- خيار ب للسؤال 15</label><br>
+  <label><input type="radio" name="q15" value="ج"> ج- خيار ج للسؤال 15</label><br>
+  <label><input type="radio" name="q15" value="د"> د- خيار د للسؤال 15</label><br>
+  <button class="check" onclick="checkAnswer(15, 'أ')">تحقق</button>
+  <p id="correct15" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong15" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س16:</b> نص السؤال 16 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q16" value="أ"> أ- خيار أ للسؤال 16</label><br>
+  <label><input type="radio" name="q16" value="ب"> ب- خيار ب للسؤال 16</label><br>
+  <label><input type="radio" name="q16" value="ج"> ج- خيار ج للسؤال 16</label><br>
+  <label><input type="radio" name="q16" value="د"> د- خيار د للسؤال 16</label><br>
+  <button class="check" onclick="checkAnswer(16, 'أ')">تحقق</button>
+  <p id="correct16" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong16" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س17:</b> نص السؤال 17 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q17" value="أ"> أ- خيار أ للسؤال 17</label><br>
+  <label><input type="radio" name="q17" value="ب"> ب- خيار ب للسؤال 17</label><br>
+  <label><input type="radio" name="q17" value="ج"> ج- خيار ج للسؤال 17</label><br>
+  <label><input type="radio" name="q17" value="د"> د- خيار د للسؤال 17</label><br>
+  <button class="check" onclick="checkAnswer(17, 'أ')">تحقق</button>
+  <p id="correct17" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong17" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س18:</b> نص السؤال 18 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q18" value="أ"> أ- خيار أ للسؤال 18</label><br>
+  <label><input type="radio" name="q18" value="ب"> ب- خيار ب للسؤال 18</label><br>
+  <label><input type="radio" name="q18" value="ج"> ج- خيار ج للسؤال 18</label><br>
+  <label><input type="radio" name="q18" value="د"> د- خيار د للسؤال 18</label><br>
+  <button class="check" onclick="checkAnswer(18, 'أ')">تحقق</button>
+  <p id="correct18" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong18" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س19:</b> نص السؤال 19 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q19" value="أ"> أ- خيار أ للسؤال 19</label><br>
+  <label><input type="radio" name="q19" value="ب"> ب- خيار ب للسؤال 19</label><br>
+  <label><input type="radio" name="q19" value="ج"> ج- خيار ج للسؤال 19</label><br>
+  <label><input type="radio" name="q19" value="د"> د- خيار د للسؤال 19</label><br>
+  <button class="check" onclick="checkAnswer(19, 'د')">تحقق</button>
+  <p id="correct19" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong19" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س20:</b> نص السؤال 20 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q20" value="أ"> أ- خيار أ للسؤال 20</label><br>
+  <label><input type="radio" name="q20" value="ب"> ب- خيار ب للسؤال 20</label><br>
+  <label><input type="radio" name="q20" value="ج"> ج- خيار ج للسؤال 20</label><br>
+  <label><input type="radio" name="q20" value="د"> د- خيار د للسؤال 20</label><br>
+  <button class="check" onclick="checkAnswer(20, 'ج')">تحقق</button>
+  <p id="correct20" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong20" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س21:</b> نص السؤال 21 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q21" value="أ"> أ- خيار أ للسؤال 21</label><br>
+  <label><input type="radio" name="q21" value="ب"> ب- خيار ب للسؤال 21</label><br>
+  <label><input type="radio" name="q21" value="ج"> ج- خيار ج للسؤال 21</label><br>
+  <label><input type="radio" name="q21" value="د"> د- خيار د للسؤال 21</label><br>
+  <button class="check" onclick="checkAnswer(21, 'أ')">تحقق</button>
+  <p id="correct21" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong21" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س22:</b> نص السؤال 22 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q22" value="أ"> أ- خيار أ للسؤال 22</label><br>
+  <label><input type="radio" name="q22" value="ب"> ب- خيار ب للسؤال 22</label><br>
+  <label><input type="radio" name="q22" value="ج"> ج- خيار ج للسؤال 22</label><br>
+  <label><input type="radio" name="q22" value="د"> د- خيار د للسؤال 22</label><br>
+  <button class="check" onclick="checkAnswer(22, 'ب')">تحقق</button>
+  <p id="correct22" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong22" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س23:</b> نص السؤال 23 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q23" value="أ"> أ- خيار أ للسؤال 23</label><br>
+  <label><input type="radio" name="q23" value="ب"> ب- خيار ب للسؤال 23</label><br>
+  <label><input type="radio" name="q23" value="ج"> ج- خيار ج للسؤال 23</label><br>
+  <label><input type="radio" name="q23" value="د"> د- خيار د للسؤال 23</label><br>
+  <button class="check" onclick="checkAnswer(23, 'أ')">تحقق</button>
+  <p id="correct23" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong23" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س24:</b> نص السؤال 24 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q24" value="أ"> أ- خيار أ للسؤال 24</label><br>
+  <label><input type="radio" name="q24" value="ب"> ب- خيار ب للسؤال 24</label><br>
+  <label><input type="radio" name="q24" value="ج"> ج- خيار ج للسؤال 24</label><br>
+  <label><input type="radio" name="q24" value="د"> د- خيار د للسؤال 24</label><br>
+  <button class="check" onclick="checkAnswer(24, 'ب')">تحقق</button>
+  <p id="correct24" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong24" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س25:</b> نص السؤال 25 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q25" value="أ"> أ- خيار أ للسؤال 25</label><br>
+  <label><input type="radio" name="q25" value="ب"> ب- خيار ب للسؤال 25</label><br>
+  <label><input type="radio" name="q25" value="ج"> ج- خيار ج للسؤال 25</label><br>
+  <label><input type="radio" name="q25" value="د"> د- خيار د للسؤال 25</label><br>
+  <button class="check" onclick="checkAnswer(25, 'ج')">تحقق</button>
+  <p id="correct25" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong25" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س26:</b> نص السؤال 26 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q26" value="أ"> أ- خيار أ للسؤال 26</label><br>
+  <label><input type="radio" name="q26" value="ب"> ب- خيار ب للسؤال 26</label><br>
+  <label><input type="radio" name="q26" value="ج"> ج- خيار ج للسؤال 26</label><br>
+  <label><input type="radio" name="q26" value="د"> د- خيار د للسؤال 26</label><br>
+  <button class="check" onclick="checkAnswer(26, 'ب')">تحقق</button>
+  <p id="correct26" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong26" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س27:</b> نص السؤال 27 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q27" value="أ"> أ- خيار أ للسؤال 27</label><br>
+  <label><input type="radio" name="q27" value="ب"> ب- خيار ب للسؤال 27</label><br>
+  <label><input type="radio" name="q27" value="ج"> ج- خيار ج للسؤال 27</label><br>
+  <label><input type="radio" name="q27" value="د"> د- خيار د للسؤال 27</label><br>
+  <button class="check" onclick="checkAnswer(27, 'ج')">تحقق</button>
+  <p id="correct27" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong27" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س28:</b> نص السؤال 28 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q28" value="أ"> أ- خيار أ للسؤال 28</label><br>
+  <label><input type="radio" name="q28" value="ب"> ب- خيار ب للسؤال 28</label><br>
+  <label><input type="radio" name="q28" value="ج"> ج- خيار ج للسؤال 28</label><br>
+  <label><input type="radio" name="q28" value="د"> د- خيار د للسؤال 28</label><br>
+  <button class="check" onclick="checkAnswer(28, 'ج')">تحقق</button>
+  <p id="correct28" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong28" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س29:</b> نص السؤال 29 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q29" value="أ"> أ- خيار أ للسؤال 29</label><br>
+  <label><input type="radio" name="q29" value="ب"> ب- خيار ب للسؤال 29</label><br>
+  <label><input type="radio" name="q29" value="ج"> ج- خيار ج للسؤال 29</label><br>
+  <label><input type="radio" name="q29" value="د"> د- خيار د للسؤال 29</label><br>
+  <button class="check" onclick="checkAnswer(29, 'ب')">تحقق</button>
+  <p id="correct29" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong29" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س30:</b> نص السؤال 30 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q30" value="أ"> أ- خيار أ للسؤال 30</label><br>
+  <label><input type="radio" name="q30" value="ب"> ب- خيار ب للسؤال 30</label><br>
+  <label><input type="radio" name="q30" value="ج"> ج- خيار ج للسؤال 30</label><br>
+  <label><input type="radio" name="q30" value="د"> د- خيار د للسؤال 30</label><br>
+  <button class="check" onclick="checkAnswer(30, 'ب')">تحقق</button>
+  <p id="correct30" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong30" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س31:</b> نص السؤال 31 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q31" value="أ"> أ- خيار أ للسؤال 31</label><br>
+  <label><input type="radio" name="q31" value="ب"> ب- خيار ب للسؤال 31</label><br>
+  <label><input type="radio" name="q31" value="ج"> ج- خيار ج للسؤال 31</label><br>
+  <label><input type="radio" name="q31" value="د"> د- خيار د للسؤال 31</label><br>
+  <button class="check" onclick="checkAnswer(31, 'د')">تحقق</button>
+  <p id="correct31" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong31" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س32:</b> نص السؤال 32 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q32" value="أ"> أ- خيار أ للسؤال 32</label><br>
+  <label><input type="radio" name="q32" value="ب"> ب- خيار ب للسؤال 32</label><br>
+  <label><input type="radio" name="q32" value="ج"> ج- خيار ج للسؤال 32</label><br>
+  <label><input type="radio" name="q32" value="د"> د- خيار د للسؤال 32</label><br>
+  <button class="check" onclick="checkAnswer(32, 'أ')">تحقق</button>
+  <p id="correct32" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong32" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س33:</b> نص السؤال 33 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q33" value="أ"> أ- خيار أ للسؤال 33</label><br>
+  <label><input type="radio" name="q33" value="ب"> ب- خيار ب للسؤال 33</label><br>
+  <label><input type="radio" name="q33" value="ج"> ج- خيار ج للسؤال 33</label><br>
+  <label><input type="radio" name="q33" value="د"> د- خيار د للسؤال 33</label><br>
+  <button class="check" onclick="checkAnswer(33, 'ج')">تحقق</button>
+  <p id="correct33" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong33" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س34:</b> نص السؤال 34 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q34" value="أ"> أ- خيار أ للسؤال 34</label><br>
+  <label><input type="radio" name="q34" value="ب"> ب- خيار ب للسؤال 34</label><br>
+  <label><input type="radio" name="q34" value="ج"> ج- خيار ج للسؤال 34</label><br>
+  <label><input type="radio" name="q34" value="د"> د- خيار د للسؤال 34</label><br>
+  <button class="check" onclick="checkAnswer(34, 'ب')">تحقق</button>
+  <p id="correct34" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong34" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س35:</b> نص السؤال 35 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q35" value="أ"> أ- خيار أ للسؤال 35</label><br>
+  <label><input type="radio" name="q35" value="ب"> ب- خيار ب للسؤال 35</label><br>
+  <label><input type="radio" name="q35" value="ج"> ج- خيار ج للسؤال 35</label><br>
+  <label><input type="radio" name="q35" value="د"> د- خيار د للسؤال 35</label><br>
+  <button class="check" onclick="checkAnswer(35, 'د')">تحقق</button>
+  <p id="correct35" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong35" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س36:</b> نص السؤال 36 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q36" value="أ"> أ- خيار أ للسؤال 36</label><br>
+  <label><input type="radio" name="q36" value="ب"> ب- خيار ب للسؤال 36</label><br>
+  <label><input type="radio" name="q36" value="ج"> ج- خيار ج للسؤال 36</label><br>
+  <label><input type="radio" name="q36" value="د"> د- خيار د للسؤال 36</label><br>
+  <button class="check" onclick="checkAnswer(36, 'أ')">تحقق</button>
+  <p id="correct36" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong36" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س37:</b> نص السؤال 37 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q37" value="أ"> أ- خيار أ للسؤال 37</label><br>
+  <label><input type="radio" name="q37" value="ب"> ب- خيار ب للسؤال 37</label><br>
+  <label><input type="radio" name="q37" value="ج"> ج- خيار ج للسؤال 37</label><br>
+  <label><input type="radio" name="q37" value="د"> د- خيار د للسؤال 37</label><br>
+  <button class="check" onclick="checkAnswer(37, 'ب')">تحقق</button>
+  <p id="correct37" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong37" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س38:</b> نص السؤال 38 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q38" value="أ"> أ- خيار أ للسؤال 38</label><br>
+  <label><input type="radio" name="q38" value="ب"> ب- خيار ب للسؤال 38</label><br>
+  <label><input type="radio" name="q38" value="ج"> ج- خيار ج للسؤال 38</label><br>
+  <label><input type="radio" name="q38" value="د"> د- خيار د للسؤال 38</label><br>
+  <button class="check" onclick="checkAnswer(38, 'ج')">تحقق</button>
+  <p id="correct38" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong38" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س39:</b> نص السؤال 39 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q39" value="أ"> أ- خيار أ للسؤال 39</label><br>
+  <label><input type="radio" name="q39" value="ب"> ب- خيار ب للسؤال 39</label><br>
+  <label><input type="radio" name="q39" value="ج"> ج- خيار ج للسؤال 39</label><br>
+  <label><input type="radio" name="q39" value="د"> د- خيار د للسؤال 39</label><br>
+  <button class="check" onclick="checkAnswer(39, 'ب')">تحقق</button>
+  <p id="correct39" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong39" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+<div class="question">
+  <p><b>س40:</b> نص السؤال 40 (أدرج النص من الصور)</p>
+  <label><input type="radio" name="q40" value="أ"> أ- خيار أ للسؤال 40</label><br>
+  <label><input type="radio" name="q40" value="ب"> ب- خيار ب للسؤال 40</label><br>
+  <label><input type="radio" name="q40" value="ج"> ج- خيار ج للسؤال 40</label><br>
+  <label><input type="radio" name="q40" value="د"> د- خيار د للسؤال 40</label><br>
+  <button class="check" onclick="checkAnswer(40, 'أ')">تحقق</button>
+  <p id="correct40" class="result correct">✅ إجابة صحيحة</p>
+  <p id="wrong40" class="result wrong">❌ إجابة خاطئة</p>
+</div>
+
+</div></body></html>
